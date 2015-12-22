@@ -18,3 +18,11 @@ SRA run ID to FASTQ (will download the SRA file and put it in a temp directory):
 /path/sratoolkit.2.3.4/bin/fastq-dump -v --split-files --gzip SRR0000000
 ```
 NCBI SRA Toolkit obtained from http://eutils.ncbi.nih.gov/Traces/sra/?view=software
+
+***
+
+Convert DOT database schema file to SVG or PNG:
+```
+dot -Tsvg file.dot > file.svg
+dot -Tpng file.dot > file.png
+```
