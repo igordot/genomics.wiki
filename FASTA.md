@@ -1,4 +1,4 @@
-Filter FASTA file by sequence length.
+Filter FASTA file by sequence length:
 ```
 # FASTA file must not be wrapped (each sequence should appear on a single line)
 
